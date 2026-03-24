@@ -1,0 +1,12 @@
+{
+  "verdict": "HOLD",
+  "reason_codes": [
+    "MISSING_REQUIRED_FIELD"
+  ],
+  "checked_rules": [
+    "R1"
+  ],
+  "timestamp_utc": "2026-03-24T20:26:00.987430+00:00",
+  "input_hash": "91af5685f92da3c5213db346330109f696170e6db5d7826527b6138e5c356b72",
+  "notes": "Missing or blank: scope"
+}

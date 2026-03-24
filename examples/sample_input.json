@@ -1,0 +1,12 @@
+{
+  "action": "evaluate",
+  "target": "val_bpb",
+  "scope": "parameter_golf_run_001",
+  "source": "train_gpt.py",
+  "context": {
+    "seq_len": 1024,
+    "layers": 11,
+    "artifact_mb": 15.1
+  },
+  "model_output": "val_bpb=1.1428"
+}
